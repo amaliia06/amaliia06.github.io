@@ -1,11 +1,9 @@
-# amaliia06.github.io
 <!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Резюме Разработчика</title>
-    <link rel="stylesheet" href="styles.css"> <!-- Подключите ваш CSS файл -->
+    <title>Резюме Гараевой Амалии</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -15,9 +13,10 @@
         }
         header {
             text-align: center;
-            padding: 10px 0;
+            padding: 20px 0;
             background-color: #333;
             color: white;
+            border-radius: 5px 5px 0 0;
         }
         h1 {
             margin: 0;
@@ -31,6 +30,8 @@
         }
         h2 {
             color: #333;
+            border-bottom: 2px solid #f4f4f4;
+            padding-bottom: 10px;
         }
         .contact-info {
             margin-bottom: 20px;
@@ -41,52 +42,64 @@
         }
         .skills li, .experience li, .education li {
             margin-bottom: 10px;
+            padding: 8px;
+            background-color: #f9f9f9;
+            border-radius: 4px;
+        }
+        a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            padding: 10px;
+            color: #666;
         }
     </style>
 </head>
 <body>
 
 <header>
-    <h1>Ильнур Ахметов</h1>
-    <p>Разработчик | Программист | Инженер</p>
+    <h1>Гараева Амалия</h1>
+    <p>Студентка | Начинающий разработчик</p>
 </header>
 
 <section class="contact-info">
     <h2>Контактная информация</h2>
-    <p>Email: ваш.email@example.com</p>
-    <p>Телефон: +7 (123) 456-78-90</p>
-    <p>GitHub: <a href="https://github.com/ваш_пользователь" target="_blank">github.com/ваш_пользователь</a></p>
+    <p>Электронная почта: amaliia_06@mail.ru</p>
+    <p>Телефон: +7 (123) 777-66-55</p>
+    <p>GitHub: <a href="https://github.com/amaliia06" target="_blank">github.com/amaliia06</a></p>
     <p>LinkedIn: <a href="https://linkedin.com/in/ваш_профиль" target="_blank">linkedin.com/in/ваш_профиль</a></p>
 </section>
 
 <section class="skills">
     <h2>Навыки</h2>
     <ul>
-        <li>HTML, CSS, JavaScript</li>
-        <li>React, Angular, Vue.js</li>
-        <li>Node.js, Express</li>
-        <li>Python, Django</li>
-        <li>SQL, MongoDB</li>
+        <li>Python</li>
+        <li>C++</li>
     </ul>
 </section>
 
 <section class="experience">
     <h2>Опыт работы</h2>
     <ul>
-        <li><strong>Компания A</strong> — Разработчик (2020 - настоящее время)</li>
-        <li><strong>Компания B</strong> — Младший разработчик (2018 - 2020)</li>
+        <li>Опыт работы в настоящее время отсутствует</li>
     </ul>
 </section>
 
 <section class="education">
     <h2>Образование</h2>
     <ul>
-        <li><strong>Университет A</strong> — Бакалавр в области информатики (2014 - 2018)</li>
+        <li><strong>Университет А</strong> — Бакалавр в области информатики (2024 - 2028)</li>
     </ul>
 </section>
 
-<footer style="text-align:center; margin-top:20px;">
-    <p>&copy; 2023 Ваше Имя. Все права защищены.</p>
+<footer>
+    <p>&copy; 2023 Гараева Амалия</p>
 </footer>
 
 </body>
